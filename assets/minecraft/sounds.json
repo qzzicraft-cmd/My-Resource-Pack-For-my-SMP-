@@ -1,0 +1,10 @@
+{
+  "music_disc.electron": {
+    "sounds": [
+      {
+        "name": "minecraft:records/electron",
+        "stream": true
+      }
+    ]
+  }
+}
