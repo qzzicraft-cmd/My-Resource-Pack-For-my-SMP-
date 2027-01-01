@@ -1,0 +1,19 @@
+{
+	"layers": {
+		"humanoid": [
+			{
+				"texture": "minecraft:qzzis_armor"
+			}
+		],
+		"humanoid_leggings": [
+			{
+				"texture": "minecraft:qzzis_armor"
+			}
+		],
+		"horse_body": [
+			{
+				"texture": "minecraft:netherite_horse_armor"
+			}
+		]
+	}
+}
