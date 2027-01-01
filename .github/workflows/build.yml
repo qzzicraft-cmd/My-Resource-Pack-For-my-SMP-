@@ -1,0 +1,26 @@
+name: Build Resource Pack
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Zip resource pack
+        run: zip -r pack.zip . -x "*.git*" ".github/*"
+
+      - name: Upload to static release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest
+          name: Latest Resource Pack
+          files: pack.zip
